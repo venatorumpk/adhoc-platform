@@ -49,8 +49,6 @@
 - Garantía
 - Contacto
 
-
-
 ##Footer
 
 - Políticas
