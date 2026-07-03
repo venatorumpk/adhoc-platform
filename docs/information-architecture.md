@@ -49,6 +49,6 @@
 - Garantía
 - Contacto
 
-##Footer
+## Footer
 
 - Políticas
