@@ -1,0 +1,28 @@
+{
+  "brand_colors": {
+    "red": "#C62E23",
+    "black": "#111111",
+    "white": "#FFFFFF",
+    "ui_green": "#4F8F5B",
+    "gray_light": "#F5F5F5",
+    "gray_border": "#E6E6E6"
+  },
+  "seo_notes": {
+    "important": "Google no depende del metadata incrustado para SEO. Lo más importante será filename, alt text, contexto HTML, dimensiones y carga optimizada.",
+    "recommended_alt_logo": "ADHOC soluciones profesionales contra plagas",
+    "recommended_alt_icon": "ADHOC control de plagas"
+  },
+  "files": [
+    "docs/site.webmanifest",
+    "src/themes/adhoc-child/assets/img/brand/adhoc-logo-black.png",
+    "src/themes/adhoc-child/assets/img/brand/adhoc-logo-red-bg.png",
+    "src/themes/adhoc-child/assets/img/brand/adhoc-logo-red.png",
+    "src/themes/adhoc-child/assets/img/brand/adhoc-logo-white.png",
+    "src/themes/adhoc-child/assets/img/icons/android-chrome-192x192.png",
+    "src/themes/adhoc-child/assets/img/icons/android-chrome-512x512.png",
+    "src/themes/adhoc-child/assets/img/icons/apple-touch-icon.png",
+    "src/themes/adhoc-child/assets/img/icons/favicon-16x16.png",
+    "src/themes/adhoc-child/assets/img/icons/favicon-32x32.png",
+    "src/themes/adhoc-child/assets/img/icons/favicon.ico"
+  ]
+}
