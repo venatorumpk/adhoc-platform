@@ -1,0 +1,36 @@
+# ADHOC Design System
+
+**Estado:** 🟢 Aprobado
+
+**Versión:** 1.0.0
+
+**Última actualización:** 2026-07-08
+
+
+## Filosofía
+
+- Mobile First
+- Minimalista
+- Profesional
+- Accesible
+- Alto rendimiento
+
+---
+
+# Colores de Marca
+
+| Nombre | HEX | Uso |
+|--------|------|-----|
+| Rojo | #C62E23 | Identidad |
+| Negro | #111111 | Texto, encabezados |
+| Blanco | #FFFFFF | Fondos |
+
+---
+
+# Colores de Interfaz
+
+| Nombre | HEX | Uso |
+|--------|------|-----|
+| Verde | #4F8F5B | Botones, enlaces, acciones |
+| Gris claro | #F5F5F5 | Fondos |
+| Gris borde | #E6E6E6 | Bordes |
