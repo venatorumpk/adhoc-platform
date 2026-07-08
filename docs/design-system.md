@@ -53,3 +53,29 @@
 - Alto contraste.
 - Evitar fuentes decorativas.
 - Limitar el uso a dos familias tipográficas.
+---
+
+# Espaciado
+
+## Unidad base
+
+8 px
+
+## Escala
+
+| Token | Valor |
+|--------|-------|
+| xs | 4 px |
+| sm | 8 px |
+| md | 16 px |
+| lg | 24 px |
+| xl | 32 px |
+| 2xl | 48 px |
+| 3xl | 64 px |
+| 4xl | 96 px |
+
+## Principios
+
+- Utilizar exclusivamente la escala definida.
+- Evitar valores arbitrarios.
+- Mantener consistencia entre componentes.
