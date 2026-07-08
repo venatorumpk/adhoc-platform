@@ -79,3 +79,20 @@
 - Utilizar exclusivamente la escala definida.
 - Evitar valores arbitrarios.
 - Mantener consistencia entre componentes.
+
+---
+
+# Border Radius
+
+| Token | Valor |
+|--------|-------|
+| --radius-sm | 6 px |
+| --radius-md | 12 px |
+| --radius-lg | 20 px |
+| --radius-xl | 32 px |
+
+## Principios
+
+- Usar bordes redondeados suaves.
+- Evitar esquinas totalmente cuadradas.
+- Mantener consistencia en botones, tarjetas e inputs.
