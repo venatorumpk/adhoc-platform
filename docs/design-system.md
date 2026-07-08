@@ -61,18 +61,18 @@
 
 8 px
 
-## Escala
+## Design Tokens
 
 | Token | Valor |
 |--------|-------|
-| xs | 4 px |
-| sm | 8 px |
-| md | 16 px |
-| lg | 24 px |
-| xl | 32 px |
-| 2xl | 48 px |
-| 3xl | 64 px |
-| 4xl | 96 px |
+| --space-xs | 4 px |
+| --space-sm | 8 px |
+| --space-md | 16 px |
+| --space-lg | 24 px |
+| --space-xl | 32 px |
+| --space-2xl | 48 px |
+| --space-3xl | 64 px |
+| --space-4xl | 96 px |
 
 ## Principios
 
