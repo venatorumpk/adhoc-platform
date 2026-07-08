@@ -34,3 +34,22 @@
 | Verde | #4F8F5B | Botones, enlaces, acciones |
 | Gris claro | #F5F5F5 | Fondos |
 | Gris borde | #E6E6E6 | Bordes |
+
+---
+
+# Tipografía
+
+## Familias
+
+| Uso | Fuente |
+|------|---------|
+| Encabezados | Poppins |
+| Texto | Inter |
+
+## Principios
+
+- Máxima legibilidad.
+- Mobile First.
+- Alto contraste.
+- Evitar fuentes decorativas.
+- Limitar el uso a dos familias tipográficas.
