@@ -25,3 +25,9 @@ wp-config.php
 
 # Archivos generados
 backups/
+
+# Archivos temporales
+.zip
+
+# Archivos de trabajo interno
+docs/project-context.md

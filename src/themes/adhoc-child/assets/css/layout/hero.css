@@ -1,0 +1,25 @@
+/*
+|--------------------------------------------------------------------------
+| Hero
+|--------------------------------------------------------------------------
+*/
+
+.hero {
+    padding: var(--space-4xl) 0;
+}
+
+.hero h1 {
+    max-width: 12ch;
+    margin: 0 0 var(--space-lg);
+    color: var(--color-text);
+}
+
+.hero p {
+    max-width: 60ch;
+    margin: 0 0 var(--space-xl);
+    color: var(--color-text);
+}
+
+.hero .wp-block-buttons {
+    margin-top: var(--space-lg);
+}
